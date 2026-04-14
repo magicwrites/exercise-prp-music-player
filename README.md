@@ -14,6 +14,7 @@
 
 - 15m to find and understand the exercise for myself
 - 5m to find some random midi songs from the internet
+- 15m bumped node from v20 to v24
 - 45m built a simple player with cursor, abandoned midi in favor of mp3 for compatibility
 
 ## Todo
